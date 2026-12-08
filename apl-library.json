@@ -1,0 +1,20 @@
+{
+  "name": "metabodirect",
+  "package": "metabodirect",
+  "version": "1.0.0",
+  "title": "مكتبة metabodirect للغة APL",
+  "description": "مكتبة metabodirect للغة APL. كلمات عربية للغة APL تلف حزمة metabodirect.",
+  "entry": "metabodirect_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "metabodirect"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "metabodirect"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-metabodirect"
+}
